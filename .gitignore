@@ -1,0 +1,14 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Ignore large data and model files (Optional: uncomment if you want to keep them off GitHub)
+# dataset.csv
+# model.pkl
+# hand_landmarker.task
